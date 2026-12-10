@@ -26,11 +26,3 @@ AeroOS is still being built. Its File Manager is not yet a general-purpose files
 Create a 64-bit virtual machine and enable EFI. Attach the AeroOS ISO as its optical disk. For networking, configure Adapter 1 as **PCnet-FAST III** with **NAT**.
 
 AeroOS is developed for VirtualBox, but the ISO should be treated as experimental. Back up important VM data before trying development builds.
-
-## Building
-
-The build requires Clang, Zig, Python 3, and the Python packages listed in `requirements.txt`.
-
-```sh
-python3 -m pip install -r requirements.txt
-make
